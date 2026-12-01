@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Norme sulla privacy – Average Slope</title>
+<title>Norme sulla privacy – Average Slope · Privacy Policy – Average Slope</title>
 <style>
 :root { color-scheme: light dark; --testo: #1d2125; --tenue: #5b636b; --fondo: #ffffff; --linea: #d9dee3; --link: #0b57d0; }
 @media (prefers-color-scheme: dark) { :root { --testo: #e3e6e9; --tenue: #a4acb4; --fondo: #15181b; --linea: #30363c; --link: #8ab4f8; } }
@@ -17,10 +17,14 @@ ul { padding-left: 1.2em; }
 li { margin-bottom: 8px; }
 a { color: var(--link); }
 footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--linea); color: var(--tenue); font-size: 0.95rem; }
+nav { margin: 0 0 28px; color: var(--tenue); }
+section + section { margin-top: 56px; padding-top: 8px; border-top: 3px double var(--linea); }
 </style>
 </head>
 <body>
 <main>
+<nav><a href="#it">Italiano</a> · <a href="#en">English</a></nav>
+<section lang="it" id="it">
 <h1>Norme sulla privacy – Average Slope</h1>
 <p>Average Slope non richiede un account, non contiene pubblicità né strumenti di analisi, e lo sviluppatore non riceve né conserva alcun dato degli utenti. Il percorso, le distanze e la pendenza vengono calcolati sul telefono.</p>
 <p>Per funzionare l'app si collega direttamente, tramite connessione cifrata, ad alcuni servizi gratuiti di terzi. Come ogni sito, questi ricevono l'indirizzo IP del dispositivo; l'uso che ne fanno è descritto nelle rispettive informative.</p>
@@ -38,6 +42,26 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--linea)
 Contatto: <a href="mailto:info@gianluigidemartino.it">info@gianluigidemartino.it</a><br>
 Ultimo aggiornamento: 30 novembre 2026
 </footer>
+</section>
+<section lang="en" id="en">
+<h1>Privacy Policy – Average Slope</h1>
+<p>Average Slope requires no account, contains no ads or analytics, and the developer neither receives nor keeps any user data. The route, the distances and the slope are worked out on the phone.</p>
+<p>To work, the app connects directly, over encrypted connections, to a few free third-party services. Like any website, they receive the device's IP address; how they use it is described in their own policies.</p>
+<ul>
+  <li>OpenFreeMap (tiles.openfreemap.org) receives the requests for the map tiles of the area shown.</li>
+  <li>Terrain Tiles on Amazon Web Services (s3.amazonaws.com) receives the requests for the terrain tiles of the area shown, to draw the shaded relief when it is on, and of the area of the route, to work out its elevations.</li>
+  <li>Photon by komoot (photon.komoot.io) receives the text searched for and the centre of the map rounded to two decimals (about a kilometre), to show nearby results first.</li>
+  <li>Open-Meteo (api.open-meteo.com) receives the coordinates of the route points, only when the previous service does not respond, to work out their elevations.</li>
+</ul>
+<p>The phone's location is optional: Android asks for it only with the user's consent, and it is used to bring the map to where the user is. The app sends it to no one; from then on, however, the requests described above concern that area. The location comes from the phone's location services (Google Play services), according to the user's settings.</p>
+<p>The device keeps only the map style, the relief option and the last area shown, to reopen the app where it was left. They are part of the Android backup, if the user has turned it on, and are deleted by uninstalling the app.</p>
+<p>The Share button sends the result, with the start and end coordinates, to the app chosen by the user, and only when the user taps it.</p>
+<p>This policy applies to the Average Slope app distributed on Google Play. If it changes, the new version will be published on this page with the date of the update.</p>
+<footer>
+Contact: <a href="mailto:info@gianluigidemartino.it">info@gianluigidemartino.it</a><br>
+Last updated: 30 November 2026
+</footer>
+</section>
 </main>
 </body>
 </html>

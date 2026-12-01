@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Norme sulla privacy – WAUF</title>
+<title>Norme sulla privacy – WAUF · Privacy Policy – WAUF</title>
 <style>
 :root { color-scheme: light dark; --testo: #1d2125; --tenue: #5b636b; --fondo: #ffffff; --linea: #d9dee3; --link: #0b57d0; }
 @media (prefers-color-scheme: dark) { :root { --testo: #e3e6e9; --tenue: #a4acb4; --fondo: #15181b; --linea: #30363c; --link: #8ab4f8; } }
@@ -17,10 +17,14 @@ ul { padding-left: 1.2em; }
 li { margin-bottom: 8px; }
 a { color: var(--link); }
 footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--linea); color: var(--tenue); font-size: 0.95rem; }
+nav { margin: 0 0 28px; color: var(--tenue); }
+section + section { margin-top: 56px; padding-top: 8px; border-top: 3px double var(--linea); }
 </style>
 </head>
 <body>
 <main>
+<nav><a href="#it">Italiano</a> · <a href="#en">English</a></nav>
+<section lang="it" id="it">
 <h1>Norme sulla privacy – WAUF</h1>
 <p>WAUF non richiede un account, non contiene pubblicità né strumenti di analisi, e lo sviluppatore non riceve né conserva alcun dato degli utenti.</p>
 <p>Per funzionare l'app invia a servizi di terzi, tramite connessione cifrata:</p>
@@ -36,6 +40,24 @@ footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--linea)
 Contatto: <a href="mailto:info@gianluigidemartino.it">info@gianluigidemartino.it</a><br>
 Ultimo aggiornamento: 30 novembre 2026
 </footer>
+</section>
+<section lang="en" id="en">
+<h1>Privacy Policy – WAUF</h1>
+<p>WAUF requires no account, contains no ads or analytics, and the developer neither receives nor keeps any user data.</p>
+<p>To work, the app sends to third-party services, over encrypted connections:</p>
+<ul>
+  <li>to adsb.lol, the "home" location chosen by the user, rounded to two decimals (about a kilometre), and the search radius, to get the list of aircraft nearby;</li>
+  <li>to adsbdb.com, the callsign of the aircraft found, to learn their route;</li>
+  <li>to OpenFreeMap, the requests for the map tiles shown, only if the user opens the map.</li>
+</ul>
+<p>Like any website, these services receive the device's IP address; how they use it is described in their own policies.</p>
+<p>Access to the phone's location is optional: it is asked for only if the user taps "Use my location", it is approximate, and it is used to fill in the fields of the home location.</p>
+<p>The device keeps only the settings (airport, home location, radius, filter). They are part of the Android backup, if the user has turned it on, and are deleted by uninstalling the app.</p>
+<footer>
+Contact: <a href="mailto:info@gianluigidemartino.it">info@gianluigidemartino.it</a><br>
+Last updated: 30 November 2026
+</footer>
+</section>
 </main>
 </body>
 </html>
